@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1.7
 
-FROM node:25-alpine AS builder
+FROM node:26-alpine AS builder
 WORKDIR /workspace
 
 COPY src/package.json src/package-lock.json ./
