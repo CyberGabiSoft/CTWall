@@ -1,12 +1,12 @@
 dependencies:
 - name: postgresql
   repository: https://charts.bitnami.com/bitnami
-  version: 18.5.16
+  version: 18.7.10
 - name: ctwall-backend
   repository: file://../../backend/helm/ctwall-backend
   version: 1.2.1
 - name: ctwall-frontend
   repository: file://../../frontend/helm/ctwall-frontend
   version: 1.2.1
-digest: sha256:c199cbdfc6835765024dc625941e4f6775e97afdfdf4585feb4739d3646c47a6
-generated: "2026-04-12T21:08:59.359172686+02:00"
+digest: sha256:a70fef5a748407f91598db4cac8282a41228810a4e391b87edc49c093f2c1910
+generated: "2026-07-01T20:09:48.010103659Z"
